@@ -298,7 +298,7 @@ footer{
             rgba(0,0,0,0.8),
             rgba(0,0,0,0.8),
             rgba(0,0,0,0)),
-       url("images/my.avif");
+       url("images/bg2.jpg");
        background-size:100% 38rem;
         }
         html{
@@ -395,7 +395,9 @@ footer{
             rgba(0,0,0,0.8),
             rgba(0,0,0,0.8),
             rgba(0,0,0,0)),
-       url("images/my.avif");
+           url("images/bg2.jpg");
+           background-size: cover;
+           background-repeat: no-repeat;
         }
         html{
             font-size:55%;
