@@ -92,10 +92,11 @@ header h1{
     100%{
         transform:scale(1);
     }
+    }
     header{
         grid-area:header;
         margin-top:1rem;
-    }
+    
     }
     main{
         grid-area:main;
