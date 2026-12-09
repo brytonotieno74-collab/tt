@@ -39,6 +39,7 @@ body{
     background-color:hsl(125, 83%, 28%);
     padding:1.5rem;
 }
+
 .navigation ul{
     display:flex;
     justify-content: center;
@@ -213,11 +214,12 @@ main,aside{
     .logo{
         display:none;
     }
-    .fa-chevron-left{
-            font-size:1.5rem;
-    }
     .navigation{
         justify-content: center;
+    }
+    .fa-chevron-left{
+        font-size:1.2rem;
+        margin-right:3rem;
     }
     header h1{
         font-size:1.4rem;
