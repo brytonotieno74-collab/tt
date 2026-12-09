@@ -96,6 +96,7 @@ header h1{
         grid-area:header;
         margin-top:1rem;
     }
+    }
     main{
         grid-area:main;
         height:100%;
