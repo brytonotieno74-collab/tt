@@ -81,6 +81,17 @@ header h1{
     .navigation{
         padding:1.5rem;
     }
+    .fa-bell{
+    animation: shake 1s infinite alternate-reverse;
+    font-size:1.3rem;
+}
+@keyframes shake{
+    0%{
+        transform:scale(1.1);
+    }
+    100%{
+        transform:scale(1);
+    }
     header{
         grid-area:header;
         margin-top:1rem;
